@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Four-season solariums for Big Bear &amp; Lake Arrowhead | Artisan Craft Custom Builders</title>
+    <meta
+      name="description"
+      content="Engineered four-season glass rooms for mountain homes in Big Bear and Lake Arrowhead. Snow-load engineering, county permits, and construction — handled by one local design-build team. Book a free feasibility consult."
+    />
+    <meta property="og:title" content="It's snowing. You're warm. You're outside." />
+    <meta
+      property="og:description"
+      content="Four-season solariums, engineered for Big Bear and Lake Arrowhead winters. Design, engineering, and permits — handled."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bigbearsolariums.com/" />
+    <link rel="canonical" href="https://bigbearsolariums.com/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#070d13" />
+
+    <!-- Above-the-fold faces: the H1 display weight and the body regular. -->
+    <link rel="preload" href="/fonts/bigshoulders-800.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/alegreyasans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+      @font-face {
+        font-family: "Big Shoulders";
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/fonts/bigshoulders-700.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Big Shoulders";
+        font-style: normal;
+        font-weight: 800;
+        font-display: swap;
+        src: url("/fonts/bigshoulders-800.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Alegreya Sans";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/fonts/alegreyasans-400.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Alegreya Sans";
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/fonts/alegreyasans-500.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Alegreya Sans";
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/fonts/alegreyasans-700.woff2") format("woff2");
+      }
+      /* Metric-matched fallbacks so text occupies the same space before
+         and after swap — without them the body copy rewrapped and pushed
+         the hero CTA down (CLS 0.18). Ratios were measured against the
+         real faces; re-measure if the font files change.
+         Systems without Arial Narrow skip the display fallback and use
+         plain sans — acceptable because the hero H1 uses hard line
+         breaks, so its height can't change on rewrap. */
+      @font-face {
+        font-family: "Big Shoulders Fallback";
+        src: local("Arial Narrow"), local("Arial");
+        size-adjust: 84.8%;
+        ascent-override: 109.8%;
+        descent-override: 21.9%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: "Alegreya Sans Fallback";
+        src: local("Arial");
+        size-adjust: 86.9%;
+        ascent-override: 115.1%;
+        descent-override: 23%;
+        line-gap-override: 0%;
+      }
+      html {
+        background-color: #070d13;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

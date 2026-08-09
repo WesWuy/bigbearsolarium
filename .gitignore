@@ -1,0 +1,12 @@
+node_modules
+dist
+dist_verify
+*.tsbuildinfo
+
+# Personal Claude Code permission overrides — local only
+.claude/settings.local.json
+.env
+.env.local
+*.local
+.DS_Store
+.vite
