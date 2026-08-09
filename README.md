@@ -5,8 +5,14 @@ four-season solariums for Big Bear / Lake Arrowhead. Built for geofenced Meta ad
 (~90% mobile). One conversion goal: a booked, address-qualified feasibility consultation.
 
 Stack: Vite + React + TypeScript + Tailwind CSS v4. Static build, no backend.
-Forms: Web3Forms. Tracking: Meta Pixel + UTM/fbclid capture. Hosting: Cloudflare Pages
-(see [DEPLOY.md](DEPLOY.md)).
+Forms: Web3Forms. Tracking: Meta Pixel + UTM/fbclid capture.
+
+Two deploy targets, both in [DEPLOY.md](DEPLOY.md):
+
+- **Proposal preview** for Anthony — GitHub Pages, auto-deployed on push to `main`.
+  Served from `/bigbearsolarium/` and **blocked from search indexing**, because it is a
+  public URL carrying a real license number and an unconfirmed price.
+- **Production** — Cloudflare Pages at `bigbearsolariums.com`, for live ad traffic.
 
 ## Commands
 
